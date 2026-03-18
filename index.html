@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login Page</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body, html {
+    height: 100%;
+}
+
+body {
+    background: url('https://sktlms.umt.edu.pk/moodle/pluginfile.php/1/theme_moove/loginbgimg/1765947176/SKT-LMS%20LoginPage%204.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo img {
+    width: 150px;
+}
+
+.login-box {
+    background: #ffffff;
+    padding: 30px;
+    width: 340px;
+    border-radius: 4px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+.login-box h2 {
+    margin-bottom: 16px;
+    color: #333;
+    font-weight: normal;
+    font-size: 19.2px;
+}
+
+.input-box {
+    display: flex;
+    border: 1px solid #dcdcdc;
+    margin-bottom: 0px;
+}
+
+.input-box .icon {
+    width: 50px;
+    background: #eeeeee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid #dcdcdc;
+    color: #555;
+    font-size: 16px;
+}
+
+.input-box input {
+    border: none;
+    outline: none;
+    padding: 10px;
+    width: 100%;
+    font-size: 14px;
+    background: #f7f7f7;
+}
+
+.options {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    background: #1f6d8c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.login-btn:hover {
+    background: #155a73;
+}
+
+.forgot {
+    margin-top: 15px;
+    font-size: 16px;
+    color: #1f6d8c;
+    cursor: pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="logo">
+    <img src="https://sktlms.umt.edu.pk/moodle/pluginfile.php/1/core_admin/logo/0x200/1765947176/umt%20logo%202020.png" alt="Logo">
+</div>
+
+<div class="login-box">
+    <h2>Already have an account?</h2>
+
+    <div class="input-box">
+        <span class="icon">
+            <i class="fa-solid fa-user"></i>
+        </span>
+        <input type="text" placeholder="Username">
+    </div>
+
+    <div class="input-box">
+        <span class="icon">
+            <i class="fa-solid fa-lock"></i>
+        </span>
+        <input type="password" placeholder="Password">
+    </div>
+
+    <div class="options">
+        <input type="checkbox" id="remember">
+        <label for="remember"> Remember username</label>
+    </div>
+
+    <button class="login-btn">Log in</button>
+
+    <p class="forgot">Forgotten your username or password?</p>
+</div>
+
+</body>
+</html>
